@@ -74,6 +74,7 @@ My daily DSA(in C++) learning journey
 | ------- |
 | [0027-remove-element](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/0088-merge-sorted-array) |
+| [0152-maximum-product-subarray](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/0229-majority-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -102,4 +103,8 @@ My daily DSA(in C++) learning journey
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/0229-majority-element-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/DwarikaAgarwal/Daily-Coding-Journey/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
